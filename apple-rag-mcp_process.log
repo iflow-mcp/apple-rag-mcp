@@ -5,3 +5,4 @@
 [2025-12-29] [✅] 修复代码问题: 无需修复，Cloudflare Workers项目
 [2025-12-29] [✅] 构建项目: TypeScript构建成功
 [2025-12-29] [⚠️] 本地测试: 项目使用streamable-http协议，需要Cloudflare Workers和D1数据库环境，无法进行stdio本地测试。项目已部署在https://mcp.apple-rag.com
+[2025-12-29] [✅] 创建并推送iflow分支: 已成功创建并推送到远程

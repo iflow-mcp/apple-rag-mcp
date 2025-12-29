@@ -1,5 +1,5 @@
 {
-  "name": "@iflow-mcp/BingoWon_apple-rag-mcp",
+  "name": "@iflow-mcp/apple-rag-mcp",
   "version": "4.6.2",
   "type": "module",
   "main": "dist/src/worker.js",
